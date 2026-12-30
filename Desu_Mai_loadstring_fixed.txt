@@ -2874,7 +2874,11 @@ function archive.install()
     end
 
      function skin(root, change)
-     change = change or paint
+     change = change or function(obj, props)
+    for key, value in pairs(props) do
+        obj[key] = value
+    end
+end
         for _, obj in ipairs(root:GetDescendants()) do
             if obj:IsA("UIGradient") then change(obj,{Enabled=false})
             elseif obj:IsA("UICorner") then change(obj,{CornerRadius=UDim.new(0,1)})
