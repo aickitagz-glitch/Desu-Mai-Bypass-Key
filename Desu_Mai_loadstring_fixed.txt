@@ -199,7 +199,6 @@ end
 }, cursorLayer)
  cursorScale = new("UIScale", {Scale = 1}, cursorGlyph)
 UserInputService.MouseIconEnabled = false
- cursorInputConnection
  cursorMoveConnection = RunService.RenderStepped:Connect(function()
     if not gui.Parent then cursorMoveConnection:Disconnect(); return end
     local mouse = UserInputService:GetMouseLocation() - cursorLayer.AbsolutePosition
