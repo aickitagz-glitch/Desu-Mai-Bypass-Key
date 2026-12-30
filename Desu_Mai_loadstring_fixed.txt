@@ -2838,7 +2838,6 @@ function archive.install()
 
     -- The photo strip is shared by all prints. Published games without
     -- EditableImage permission can use the matching uploaded strip instead.
-     function loadStrip()
         if strip or archive.atlasId ~= "" then return end
         local image = game:GetService("AssetService"):CreateEditableImage({Size=Vector2.new(128,640)})
         if not image then return end
