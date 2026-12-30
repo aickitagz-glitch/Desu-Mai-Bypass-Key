@@ -1240,7 +1240,6 @@ end)
  killerVisuals = {}
  bodyHighlightEnabled = false
  bodyAlertSeen = {}
- scanBlackened
 
 do
     local detector = makeToggle(mainPage, "Blackened Detector", "Catch & victim alerts. Tap here to replay the catch.", false,
