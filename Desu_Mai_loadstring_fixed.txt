@@ -1627,7 +1627,6 @@ end
 -- Record the first time this client observes each replicated victim model.
 -- Fixed EST (UTC-5), formatted with a 12-hour clock.
  victimDetectedAt = setmetatable({}, {__mode = "k"})
- showVictimPopup
  lastVictimAt = setmetatable({}, {__mode = "k"})
  function recordVictim(model, player)
     if victimDetectedAt[model] then return end
@@ -2430,7 +2429,6 @@ do
     end)
 end
 
- espConnection
 espConnection = RunService.Heartbeat:Connect(function(dt)
     if not gui.Parent then
         espConnection:Disconnect()
@@ -2539,7 +2537,6 @@ end)
 ----------------------------------------------------------------------
  animStart = os.clock()
  nextBlink, blinkUntil = animStart + 2.5, 0
- hubConnection
 hubConnection = RunService.Heartbeat:Connect(function(dt)
     if not gui.Parent then
         hubConnection:Disconnect()
